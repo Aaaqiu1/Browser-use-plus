@@ -1,0 +1,28 @@
+# Gemma3 4B浏览器自动化项目依赖
+
+# 核心依赖
+browser-use>=0.1.0
+ollama>=0.1.0
+langchain-ollama>=0.3.7
+langchain>=0.1.0
+
+# 浏览器相关
+playwright>=1.40.0
+selenium>=4.15.0
+
+# 异步支持
+asyncio
+aiohttp>=3.9.0
+
+# 日志和配置
+python-dotenv>=1.0.0
+pydantic>=2.5.0
+
+# 视觉功能依赖（必需）
+Pillow>=10.0.0
+opencv-python>=4.8.0
+numpy>=1.24.0
+
+# 可选：数据处理
+pandas>=2.1.0
+beautifulsoup4>=4.12.0
